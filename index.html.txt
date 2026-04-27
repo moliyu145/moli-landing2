@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moli 犬吠防护项圈</title>
+<style>
+    /* 全局样式 */
+    body {
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #FAFAF8;
+        color: #222;
+        line-height: 1.6;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 100px 20px;
+        background-color: #fff;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        font-size: 1.25rem;
+        margin-bottom: 40px;
+        color: #555;
+    }
+
+    .btn {
+        background-color: #222;
+        color: #fff;
+        padding: 15px 40px;
+        border-radius: 25px;
+        font-size: 1rem;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background-color: #555;
+    }
+
+    /* Features Section */
+    .features {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 80px 20px;
+        background-color: #FAFAF8;
+    }
+
+    .feature-card {
+        flex: 1 1 45%;
+        background-color: #fff;
+        margin: 10px;
+        padding: 40px 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    .feature-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .feature-card h3 {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    .feature-card p {
+        color: #555;
+        font-size: 1rem;
+    }
+
+    /* Scenarios Section */
+    .scenarios {
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    .scenarios h2 {
+        font-size: 2rem;
+        margin-bottom: 40px;
+    }
+
+    .scenario-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .scenario-card {
+        flex: 1 1 200px;
+        background-color: #fff;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    }
+
+    .scenario-card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .scenario-card p {
+        padding: 15px;
+        font-size: 1rem;
+        color: #555;
+    }
+
+    /* Testimonials Section */
+    .testimonials {
+        padding: 80px 20px;
+        background-color: #fff;
+        text-align: center;
+    }
+
+    .testimonials h2 {
+        font-size: 2rem;
+        margin-bottom: 40px;
+    }
+
+    .testimonial-card {
+        max-width: 600px;
+        margin: 0 auto 20px;
+        padding: 30px 20px;
+        border-left: 4px solid #222;
+        background-color: #FAFAF8;
+        border-radius: 10px;
+        font-style: italic;
+        color: #555;
+    }
+
+    /* CTA Section */
+    .cta {
+        padding: 80px 20px;
+        text-align: center;
+        background-color: #222;
+        color: #fff;
+    }
+
+    .cta h2 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #FAFAF8;
+        padding: 40px 20px;
+        text-align: center;
+        color: #555;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px){
+        .features {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .feature-card {
+            flex: 1 1 90%;
+        }
+
+        .scenario-grid {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h1>让爱犬从容安静，每一刻都安心</h1>
+        <p>Moli 犬吠防护项圈 — 科技守护，静享陪伴</p>
+        <a href="#" class="btn">立即购买</a>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features container">
+    <div class="feature-card">
+        <h3>智能防吠</h3>
+        <p>精准传感技术，温和提醒犬只，减少误触发。</p>
+    </div>
+    <div class="feature-card">
+        <h3>舒适佩戴</h3>
+        <p>轻量材质，贴合颈部曲线，长时间佩戴无负担。</p>
+    </div>
+    <div class="feature-card">
+        <h3>持久续航</h3>
+        <p>一次充电，连续使用数周，旅行无忧。</p>
+    </div>
+    <div class="feature-card">
+        <h3>简约设计</h3>
+        <p>高级感外观，低调却不失质感。</p>
+    </div>
+</section>
+
+<!-- Scenarios Section -->
+<section class="scenarios">
+    <h2>适合各种生活场景</h2>
+    <div class="scenario-grid">
+        <div class="scenario-card">
+            <img src="https://via.placeholder.com/300x150" alt="家庭室内">
+            <p>家庭室内安静陪伴</p>
+        </div>
+        <div class="scenario-card">
+            <img src="https://via.placeholder.com/300x150" alt="公园散步">
+            <p>公园散步</p>
+        </div>
+        <div class="scenario-card">
+            <img src="https://via.placeholder.com/300x150" alt="训练">
+            <p>宠物训练</p>
+        </div>
+        <div class="scenario-card">
+            <img src="https://via.placeholder.com/300x150" alt="旅行">
+            <p>旅行出行</p>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+    <h2>主人们都在说…</h2>
+    <div class="testimonial-card">
+        “Moli项圈让小黑不再吠个不停，邻居都称赞它的神奇效果。” — 李女士
+    </div>
+    <div class="testimonial-card">
+        “佩戴舒适，智能防吠功能真的很精准，非常满意。” — 王先生
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta">
+    <h2>给爱犬一个宁静的生活</h2>
+    <a href="#" class="btn">立即购买</a>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>Moli — 高级宠物智能用品</p>
+    <p>关注我们：Instagram | Facebook | TikTok</p>
+    <p>客服：support@moli.com</p>
+</footer>
+
+</body>
+</html>
